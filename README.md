@@ -23,7 +23,7 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 0 | How an LLM answers a prompt, start to finish | [PDF](worksheets/m00/0-how-an-llm-answers-a-prompt-start-to-finish.pdf) | — | — |
+| 0 | How an LLM answers a prompt, start to finish | [PDF](worksheets/m00/0-how-an-llm-answers-a-prompt-start-to-finish.pdf) | [watch](https://www.youtube.com/watch?v=mu65hCEvyWA) | — |
 
 ### M1 · Learning from data
 
