@@ -13,6 +13,7 @@ here, and a short **"solved live"** video that works through every question.
 
 - Watch the course: https://www.youtube.com/playlist?list=PLYI1YZ0a7ff0
 - Channel: https://www.youtube.com/channel/UCYOKW2nbzRJuBEwWrxP7xMQ
+- Videos are published with YouTube API Services: [privacy policy](PRIVACY.md) · [terms of service](TERMS.md) · [YouTube Terms of Service](https://www.youtube.com/t/terms)
 
 New worksheets are added as each episode is released. A dash means "not out yet".
 
