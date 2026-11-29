@@ -11,7 +11,7 @@ here, and a short **"solved live"** video that works through every question.
 2. Print the sheet (or open it on a tablet) and do it with a pen and a calculator. Hints are on the sheet.
 3. Check yourself with the worked solutions on the last pages, or watch the "solved live" clip.
 
-- Watch the course: https://www.youtube.com/channel/UCYOKW2nbzRJuBEwWrxP7xMQ
+- Watch the course: https://www.youtube.com/playlist?list=PLYI1YZ0a7ff0
 - Channel: https://www.youtube.com/channel/UCYOKW2nbzRJuBEwWrxP7xMQ
 
 New worksheets are added as each episode is released. A dash means "not out yet".
