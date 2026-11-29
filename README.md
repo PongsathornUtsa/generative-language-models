@@ -208,6 +208,13 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 | 13.8 | Wrong answers and prompt injection | — | — | — |
 | 13.9 | Privacy, law and accessibility | — | — | — |
 
+## Upload tool (YouTube API Services)
+
+The course's videos are published to its YouTube channel with a small private tool, genlm-uploader, which uses
+YouTube API Services. Its [privacy policy](PRIVACY.md) and [terms of service](TERMS.md) are in this repository;
+see also the [YouTube Terms of Service](https://www.youtube.com/t/terms) and the
+[Google Privacy Policy](https://policies.google.com/privacy).
+
 ## Licence
 
 The worksheets are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): you may share, print,
