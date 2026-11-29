@@ -9,10 +9,10 @@ data is described in the Google Privacy Policy (https://policies.google.com/priv
 
 ## What it accesses and why
 
-With the channel owner's permission (Google sign-in, scope `youtube`), it calls the YouTube Data API to:
-upload the course's own videos (`videos.insert`), set their titles, descriptions and tags (`videos.update`), set
-their thumbnails (`thumbnails.set`), and create playlists and add the videos to them (`playlists.insert`,
-`playlistItems.list`, `playlistItems.insert`); `channels.list` confirms which channel it is signed in to.
+With the channel owner's permission (Google sign-in, scope `youtube`), it calls the YouTube Data API to find the
+course videos the owner has uploaded (`channels.list`, `playlistItems.list`), keep their titles, descriptions and
+tags up to date (`videos.update`), and create the course playlists and keep them in order (`playlists.insert`,
+`playlistItems.insert`, `playlistItems.update`).
 
 ## What it stores, shares and collects
 

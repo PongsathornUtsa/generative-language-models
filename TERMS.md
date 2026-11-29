@@ -2,8 +2,8 @@
 
 Last updated: 29 November 2026
 
-genlm-uploader is a private tool of the "Generative Language Models" course for uploading the course's own videos
-to its own YouTube channel. It is not offered to other users.
+genlm-uploader is a private tool of the "Generative Language Models" course that keeps the course's own videos on
+its own YouTube channel up to date (descriptions, links and playlists). It is not offered to other users.
 
 1. **It uses YouTube API Services.** By using genlm-uploader you agree to be bound by the YouTube Terms of Service:
    https://www.youtube.com/t/terms. Data is handled as described in our privacy policy (PRIVACY.md) and the Google
