@@ -30,15 +30,15 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
 | 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | [watch](https://www.youtube.com/watch?v=t9ZKO5PsLUc) | — |
-| 1.2 | How a model learns from one example | — | — | — |
-| 1.3 | Backpropagation through a real layer, by hand | — | — | — |
-| 1.4 | Batches, and what training really costs | — | — | — |
-| 1.5 | Adam, explained with real numbers | — | — | — |
-| 1.6 | Learning-rate schedules: warmup and decay | — | — | — |
-| 1.7 | Overfitting, early stopping, and why accuracy lies | — | — | — |
-| 1.8 | Logits, softmax and cross-entropy | — | — | — |
-| 1.9 | Embeddings: a lookup table the model learns | — | — | — |
-| 1.10 | Why deep networks fail to train | — | — | — |
+| 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | — | — |
+| 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | — | — |
+| 1.4 | Batches, and what training really costs | [PDF](worksheets/m01/1.4-batches-and-what-training-really-costs.pdf) | — | — |
+| 1.5 | Adam, explained with real numbers | [PDF](worksheets/m01/1.5-adam-explained-with-real-numbers.pdf) | — | — |
+| 1.6 | Learning-rate schedules: warmup and decay | [PDF](worksheets/m01/1.6-learning-rate-schedules-warmup-and-decay.pdf) | — | — |
+| 1.7 | Overfitting, early stopping, and why accuracy lies | [PDF](worksheets/m01/1.7-overfitting-early-stopping-and-why-accuracy-lies.pdf) | — | — |
+| 1.8 | Logits, softmax and cross-entropy | [PDF](worksheets/m01/1.8-logits-softmax-and-cross-entropy.pdf) | — | — |
+| 1.9 | Embeddings: a lookup table the model learns | [PDF](worksheets/m01/1.9-embeddings-a-lookup-table-the-model-learns.pdf) | — | — |
+| 1.10 | Why deep networks fail to train | [PDF](worksheets/m01/1.10-why-deep-networks-fail-to-train.pdf) | — | — |
 
 ### M2 · The GPU
 
