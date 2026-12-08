@@ -23,17 +23,17 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 0 | How an LLM answers a prompt, start to finish | [PDF](worksheets/m00/0-how-an-llm-answers-a-prompt-start-to-finish.pdf) | [watch](https://www.youtube.com/watch?v=mu65hCEvyWA) | [watch](https://www.youtube.com/watch?v=bAJ3dun1-Uk) |
+| 0 | How an LLM answers a prompt, start to finish | [PDF](worksheets/m00/0-how-an-llm-answers-a-prompt-start-to-finish.pdf) | — | — |
 
 ### M1 · Learning from data
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | [watch](https://www.youtube.com/watch?v=t9ZKO5PsLUc) | [watch](https://www.youtube.com/watch?v=wBz7oYQ0VJ4) |
-| 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | [watch](https://www.youtube.com/watch?v=vA0PMlNkIYs) | [watch](https://www.youtube.com/watch?v=cYXBOY52KYA) |
-| 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | [watch](https://www.youtube.com/watch?v=Qwwg0S7LC6g) | [watch](https://www.youtube.com/watch?v=fQUDvdVzqec) |
-| 1.4 | Batches, and what training really costs | [PDF](worksheets/m01/1.4-batches-and-what-training-really-costs.pdf) | [watch](https://www.youtube.com/watch?v=9IkTTXdUAIo) | [watch](https://www.youtube.com/watch?v=K2oQ3wiDBR0) |
-| 1.5 | Adam, explained with real numbers | [PDF](worksheets/m01/1.5-adam-explained-with-real-numbers.pdf) | [watch](https://www.youtube.com/watch?v=WCjQE7vFRYg) | [watch](https://www.youtube.com/watch?v=jAOhGcpq0cg) |
+| 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | — | — |
+| 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | — | — |
+| 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | — | — |
+| 1.4 | Batches, and what training really costs | [PDF](worksheets/m01/1.4-batches-and-what-training-really-costs.pdf) | — | — |
+| 1.5 | Adam, explained with real numbers | [PDF](worksheets/m01/1.5-adam-explained-with-real-numbers.pdf) | — | — |
 | 1.6 | Learning-rate schedules: warmup and decay | [PDF](worksheets/m01/1.6-learning-rate-schedules-warmup-and-decay.pdf) | — | — |
 | 1.7 | Overfitting, early stopping, and why accuracy lies | [PDF](worksheets/m01/1.7-overfitting-early-stopping-and-why-accuracy-lies.pdf) | — | — |
 | 1.8 | Logits, softmax and cross-entropy | [PDF](worksheets/m01/1.8-logits-softmax-and-cross-entropy.pdf) | — | — |
