@@ -23,7 +23,7 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 0 | How an LLM answers a prompt, start to finish | [PDF](worksheets/m00/0-how-an-llm-answers-a-prompt-start-to-finish.pdf) | — | — |
+| 0 | How an LLM answers a prompt, start to finish | [PDF](worksheets/m00/0-how-an-llm-answers-a-prompt-start-to-finish.pdf) | [watch](https://www.youtube.com/watch?v=pJbH_qsizo4) | [watch](https://www.youtube.com/watch?v=jCbAAqrwq1A) |
 
 ### M1 · Learning from data
 
@@ -44,22 +44,22 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 2.1 | 312 TFLOPS, 100 tokens/s: the roofline | — | — | — |
-| 2.2 | Inside a GPU: SMs, warps and threads | — | — | — |
-| 2.3 | The GPU memory ladder | — | — | — |
-| 2.4 | Tensor Cores, and why everything is a GEMM | — | — | — |
-| 2.5 | Number formats: how few bits are enough? | — | — | — |
-| 2.6 | Will the model fit in GPU memory? | — | — | — |
-| 2.7 | NVLink and NVSwitch: how eight GPUs talk | — | — | — |
-| 2.8 | DGX, MIG and the NVIDIA software stack | — | — | — |
+| 2.1 | 312 TFLOPS, 100 tokens/s: the roofline | [PDF](worksheets/m02/2.1-312-tflops-100-tokens-s-the-roofline.pdf) | — | — |
+| 2.2 | Inside a GPU: SMs, warps and threads | [PDF](worksheets/m02/2.2-inside-a-gpu-sms-warps-and-threads.pdf) | — | — |
+| 2.3 | The GPU memory ladder | [PDF](worksheets/m02/2.3-the-gpu-memory-ladder.pdf) | — | — |
+| 2.4 | Tensor Cores, and why everything is a GEMM | [PDF](worksheets/m02/2.4-tensor-cores-and-why-everything-is-a-gemm.pdf) | — | — |
+| 2.5 | Number formats: how few bits are enough? | [PDF](worksheets/m02/2.5-number-formats-how-few-bits-are-enough.pdf) | — | — |
+| 2.6 | Will the model fit in GPU memory? | [PDF](worksheets/m02/2.6-will-the-model-fit-in-gpu-memory.pdf) | — | — |
+| 2.7 | NVLink and NVSwitch: how eight GPUs talk | [PDF](worksheets/m02/2.7-nvlink-and-nvswitch-how-eight-gpus-talk.pdf) | — | — |
+| 2.8 | DGX, MIG and the NVIDIA software stack | [PDF](worksheets/m02/2.8-dgx-mig-and-the-nvidia-software-stack.pdf) | — | — |
 
 ### M3 · Inside a transformer
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 3.1 | Tokens and embeddings | — | — | — |
-| 3.2 | Why attention replaced RNNs | — | — | — |
-| 3.3 | Attention, computed by hand | — | — | — |
+| 3.1 | Tokens and embeddings | [PDF](worksheets/m03/3.1-tokens-and-embeddings.pdf) | — | — |
+| 3.2 | Why attention replaced RNNs | [PDF](worksheets/m03/3.2-why-attention-replaced-rnns.pdf) | — | — |
+| 3.3 | Attention, computed by hand | [PDF](worksheets/m03/3.3-attention-computed-by-hand.pdf) | — | — |
 | 3.4 | Where attention's weights come from | — | — | — |
 | 3.5 | Multi-head attention and the causal mask | — | — | — |
 | 3.6 | Positional encoding, from sine waves to RoPE | — | — | — |
