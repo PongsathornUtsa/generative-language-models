@@ -29,7 +29,7 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
-| 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | — | — |
+| 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | [watch](https://www.youtube.com/watch?v=bs1dUeB6bnQ) | [watch](https://www.youtube.com/watch?v=D1eMAqQ7_PA) |
 | 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | — | — |
 | 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | — | — |
 | 1.4 | Batches, and what training really costs | [PDF](worksheets/m01/1.4-batches-and-what-training-really-costs.pdf) | — | — |
