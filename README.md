@@ -60,11 +60,11 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 | 3.1 | Tokens and embeddings | [PDF](worksheets/m03/3.1-tokens-and-embeddings.pdf) | — | — |
 | 3.2 | Why attention replaced RNNs | [PDF](worksheets/m03/3.2-why-attention-replaced-rnns.pdf) | — | — |
 | 3.3 | Attention, computed by hand | [PDF](worksheets/m03/3.3-attention-computed-by-hand.pdf) | — | — |
-| 3.4 | Where attention's weights come from | — | — | — |
-| 3.5 | Multi-head attention and the causal mask | — | — | — |
-| 3.6 | Positional encoding, from sine waves to RoPE | — | — | — |
-| 3.7 | Inside a transformer layer | — | — | — |
-| 3.8 | Counting a transformer's parameters | — | — | — |
+| 3.4 | Where attention's weights come from | [PDF](worksheets/m03/3.4-where-attention-s-weights-come-from.pdf) | — | — |
+| 3.5 | Multi-head attention and the causal mask | [PDF](worksheets/m03/3.5-multi-head-attention-and-the-causal-mask.pdf) | — | — |
+| 3.6 | Positional encoding, from sine waves to RoPE | [PDF](worksheets/m03/3.6-positional-encoding-from-sine-waves-to-rope.pdf) | — | — |
+| 3.7 | Inside a transformer layer | [PDF](worksheets/m03/3.7-inside-a-transformer-layer.pdf) | — | — |
+| 3.8 | Counting a transformer's parameters | [PDF](worksheets/m03/3.8-counting-a-transformer-s-parameters.pdf) | — | — |
 | 3.9 | Encoder, decoder, or both? | — | — | — |
 | 3.10 | The KV cache, GQA and MoE: what they cost | — | — | — |
 | 3.11 | Pretraining objectives | — | — | — |
