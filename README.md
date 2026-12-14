@@ -30,7 +30,7 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 | # | Episode | Worksheet | Video | Solved live |
 |---|---|---|---|---|
 | 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | [watch](https://www.youtube.com/watch?v=bs1dUeB6bnQ) | [watch](https://www.youtube.com/watch?v=D1eMAqQ7_PA) |
-| 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | — | — |
+| 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | [watch](https://www.youtube.com/watch?v=X3jbdoYdblk) | [watch](https://www.youtube.com/watch?v=CK_VQDdEOi4) |
 | 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | — | — |
 | 1.4 | Batches, and what training really costs | [PDF](worksheets/m01/1.4-batches-and-what-training-really-costs.pdf) | — | — |
 | 1.5 | Adam, explained with real numbers | [PDF](worksheets/m01/1.5-adam-explained-with-real-numbers.pdf) | — | — |
@@ -65,8 +65,8 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 | 3.6 | Positional encoding, from sine waves to RoPE | [PDF](worksheets/m03/3.6-positional-encoding-from-sine-waves-to-rope.pdf) | — | — |
 | 3.7 | Inside a transformer layer | [PDF](worksheets/m03/3.7-inside-a-transformer-layer.pdf) | — | — |
 | 3.8 | Counting a transformer's parameters | [PDF](worksheets/m03/3.8-counting-a-transformer-s-parameters.pdf) | — | — |
-| 3.9 | Encoder, decoder, or both? | — | — | — |
-| 3.10 | The KV cache, GQA and MoE: what they cost | — | — | — |
+| 3.9 | Encoder, decoder, or both? | [PDF](worksheets/m03/3.9-encoder-decoder-or-both.pdf) | — | — |
+| 3.10 | The KV cache, GQA and MoE: what they cost | [PDF](worksheets/m03/3.10-the-kv-cache-gqa-and-moe-what-they-cost.pdf) | — | — |
 | 3.11 | Pretraining objectives | — | — | — |
 | 3.12 | Sentence embeddings: one vector per text | — | — | — |
 | 3.13 | From hidden state to next token | — | — | — |
