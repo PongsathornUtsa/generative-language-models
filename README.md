@@ -31,7 +31,7 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 |---|---|---|---|---|
 | 1.1 | Neurons and layers: why it's all matrix multiplication | [PDF](worksheets/m01/1.1-neurons-and-layers-why-it-s-all-matrix-multiplication.pdf) | [watch](https://www.youtube.com/watch?v=bs1dUeB6bnQ) | [watch](https://www.youtube.com/watch?v=D1eMAqQ7_PA) |
 | 1.2 | How a model learns from one example | [PDF](worksheets/m01/1.2-how-a-model-learns-from-one-example.pdf) | [watch](https://www.youtube.com/watch?v=X3jbdoYdblk) | [watch](https://www.youtube.com/watch?v=CK_VQDdEOi4) |
-| 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | — | — |
+| 1.3 | Backpropagation through a real layer, by hand | [PDF](worksheets/m01/1.3-backpropagation-through-a-real-layer-by-hand.pdf) | [watch](https://www.youtube.com/watch?v=wMlj1_04rOw) | [watch](https://www.youtube.com/watch?v=aZdl0yaH2ko) |
 | 1.4 | Batches, and what training really costs | [PDF](worksheets/m01/1.4-batches-and-what-training-really-costs.pdf) | — | — |
 | 1.5 | Adam, explained with real numbers | [PDF](worksheets/m01/1.5-adam-explained-with-real-numbers.pdf) | — | — |
 | 1.6 | Learning-rate schedules: warmup and decay | [PDF](worksheets/m01/1.6-learning-rate-schedules-warmup-and-decay.pdf) | — | — |
