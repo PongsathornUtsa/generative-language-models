@@ -67,7 +67,7 @@ New worksheets are added as each episode is released. A dash means "not out yet"
 | 3.8 | Counting a transformer's parameters | [PDF](worksheets/m03/3.8-counting-a-transformer-s-parameters.pdf) | — | — |
 | 3.9 | Encoder, decoder, or both? | [PDF](worksheets/m03/3.9-encoder-decoder-or-both.pdf) | — | — |
 | 3.10 | The KV cache, GQA and MoE: what they cost | [PDF](worksheets/m03/3.10-the-kv-cache-gqa-and-moe-what-they-cost.pdf) | — | — |
-| 3.11 | Pretraining objectives | — | — | — |
+| 3.11 | Pretraining objectives | [PDF](worksheets/m03/3.11-pretraining-objectives.pdf) | — | — |
 | 3.12 | Sentence embeddings: one vector per text | — | — | — |
 | 3.13 | From hidden state to next token | — | — | — |
 | 3.14 | Decoding: greedy, beam search and temperature | — | — | — |
